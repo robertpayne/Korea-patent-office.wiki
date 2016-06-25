@@ -1,0 +1,12 @@
+Patent procedure is signified mainly at the time when you create something new. It is generally advisable to patent your idea. Every country possess its patent office.
+For searching Korean patent office it is wiser for you to research well over internet. Legal terms differ as per the country's rule. So it is advisable to file for patent after taking professional help. You can get more information on agreement with the assistance of Korean patent office through the web page.
+
+If you look forward to file patent cooperation treaty searching in the Korean office then make sure of certain things.
+The language to be used is kept in mind. For in Korea as per the stated rules, you can English or Korean language to file for patent. In case if English is the language you are using then as per rules it is essential for you to submit its Korean translation within fourteen months. At times it is easy to get early filing date.
+
+Several facilities are a part of the Korean patent act. Hence this makes filing requirements very easy. It is important for you to finish filing provision in the predetermined time as per the Korean patent act on the basis of the earliest priority date.There is certain time limit when it comes to claiming your right. Make sure the searching authority designation rights to continue after stated time span then consider refill the paperwork. 
+
+File for authorization on right time and for this the professional team keeps an eye on you. If you want patent rights to remain secured universally then carry out international patent search. But in this regards you better seek professional help from the patent office.
+The professional International patent search services has become the need if you like to know details related to annual fees payment. These are the services that can offer you with the information regarding the payment procedure and period available for the payment in the Korean states. If you happen to miss out making payment then your patent can get lapsed.
+
+Claiming rights of indefinite business including those of the patent, company's logo, copyright, etc. Like other assets, there is need of management of such assets as well. The patent cooperation treaty searching laws keep changing within regular time interval. In order to make legal authority on this kind of property you will require the [Korean patent office guidance and assistance](http://www.ipkcenter.com).
